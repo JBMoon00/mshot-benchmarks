@@ -7,6 +7,8 @@ Benchmark **results** for the field-line / guiding-centre tool **mshot**, on **p
 > Upstream input files, FLARE source code and FLARE output files are not copied here: every case links to the
 > upstream source (see [REPRODUCE.md](REPRODUCE.md)).
 
+See also the [example gallery](GALLERY.md) (field-line tracing, footprint maps, guiding-centre orbits).
+
 ## Cases
 
 | Case | What | Reference | Status | Page |
