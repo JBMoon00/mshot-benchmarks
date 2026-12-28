@@ -54,7 +54,7 @@ Full-grid (601 x 351) runs were done on shared nodes while other jobs were runni
 ## Versions and hardware
 
 - FLARE: source snapshot with CHANGELOG release 1.4.5 (2026-07-21), GNU Fortran 14.2 build, MOOSE library as required by FLARE.
-- mshot: 1.7 plus a footprint feature in a development copy (1.8-dev, 2026-12-28; not yet released).
+- mshot: 1.8 (2026-12-28; adds the footprint feature, results here were produced with the development copy that became 1.8).
 - Hardware: single-socket jobs on Intel Xeon Gold 6530 nodes of a Slurm cluster; core counts are given on each case page.
 
 ## Limitations

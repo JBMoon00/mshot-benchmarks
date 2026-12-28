@@ -46,7 +46,7 @@ Pass/fail (criteria fixed before the runs):
 ## Not claimed / caveats
 - 60 kAt uses a linearly scaled 45 kAt response (see README).
 - The wall is a polygon in mshot and a B-spline in FLARE (target nodes differ by up to 1.5e-6 m).
-- The footprint feature is in a development copy of mshot (1.8-dev) and is not released.
+- The footprint feature was released in mshot 1.8; these results come from the development copy that became 1.8 (the released build reproduces them on the 756-node check).
 - Published inner-45 and 60 kAt values: **TODO: verify** against Nucl. Fusion 64, 076035.
 - Performance: only the raw single-core timing in the README (not equal-error). No speed-up is claimed.
 - Disagreement of per-node fates in marginal cases is expected for chaotic lines; only map statistics and d_max are compared.
