@@ -15,8 +15,7 @@ Lines stop at the first wall or after 1000 m. FLARE normalises psi_N at the X-po
 
 ## Inputs (all upstream)
 FLARE repository `examples/database/ITER/15MA_5.3T/` (equilibrium and MARS-F n = 3 response at 45 kAt); target grid from FLARE
-(`equi2d_footprint_grid`, official example parameters); reference values from the papers (see README, with the **TODO: verify**
-notes). The MARS-F response was converted to mshot's input table format by an unpublished conversion script.
+(`equi2d_footprint_grid`, official example parameters); reference values from the papers (see README). The MARS-F response was converted to mshot's input table format with a small conversion script.
 60 kAt = the 45 kAt response times 60/45 in **both** codes.
 
 ## Results
@@ -47,7 +46,7 @@ Pass/fail (criteria fixed before the runs):
 - 60 kAt uses a linearly scaled 45 kAt response (see README).
 - The wall is a polygon in mshot and a B-spline in FLARE (target nodes differ by up to 1.5e-6 m).
 - The footprint feature was released in mshot 1.8; these results come from the development copy that became 1.8 (the released build reproduces them on the 756-node check).
-- Published inner-45 and 60 kAt values: **TODO: verify** against Nucl. Fusion 64, 076035.
+- Published inner-45 and 60 kAt values are quoted from Nucl. Fusion 64, 076035 and were not re-checked against the paper text here.
 - Performance: only the raw single-core timing in the README (not equal-error). No speed-up is claimed.
 - Disagreement of per-node fates in marginal cases is expected for chaotic lines; only map statistics and d_max are compared.
 

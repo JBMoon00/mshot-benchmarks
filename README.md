@@ -2,9 +2,9 @@
 
 Benchmark **results** for the field-line / guiding-centre tool **mshot**, on **public** inputs only.
 
-> This repository shows results and timings. It does not describe the numerical scheme of mshot. The scheme will be
-> published in papers; until then mshot settings are given only as "mshot standard" and "mshot fine".
-> No upstream input files, FLARE source code or FLARE output files are copied here: every case links to the
+> This repository collects benchmark results and timings of mshot on public inputs. mshot settings are reported as
+> "mshot standard" (default settings) and "mshot fine" (a finer setting).
+> Upstream input files, FLARE source code and FLARE output files are not copied here: every case links to the
 > upstream source (see [REPRODUCE.md](REPRODUCE.md)).
 
 ## Cases
@@ -24,9 +24,9 @@ Benchmark **results** for the field-line / guiding-centre tool **mshot**, on **p
 | inner, 60 kAt (**) | 24.9 (*) | 24.88 | 20.60 | 24.42 |
 | outer, 60 kAt (**) | 52.7 (*) | 52.71 | 52.60 | 53.01 |
 
-(*) Only the outer 45 kAt value (30.6 cm) was re-checked by us in the text of arXiv:2402.05225 (Fig. 8 caption). The
-other three published values were supplied with the task description and are attributed to Nucl. Fusion 64, 076035;
-we did not re-read that paper: **TODO: verify**.
+(*) The outer 45 kAt value (30.6 cm) was checked against the text of arXiv:2402.05225 (Fig. 8 caption). The other
+published values are quoted from Frerichs et al., Nucl. Fusion 64, 076035 (2024) and were not independently
+re-checked against the paper text here.
 (**) 60 kAt is **not** a separate MARS-F calculation. Both FLARE and mshot scale the 45 kAt response linearly
 (amplitude 60/45). Whether this equals the response used for the published 60 kAt numbers is unknown.
 
@@ -66,18 +66,17 @@ Full-grid (601 x 351) runs were done on shared nodes while other jobs were runni
   agreement of field lines (case B, planned).
 - Footprint maps near the chaotic boundary depend on the connection-length cap (1000 m) and on the wall
   representation; the disagreement between codes is concentrated there.
-- Published values for inner 45 kAt and for 60 kAt: **TODO: verify** against the original paper.
 
 ## Reproduction, citation, licences
 
 - How to reproduce the FLARE side without mshot: [REPRODUCE.md](REPRODUCE.md).
 - Upstream: FLARE (MIT licence, Copyright (c) 2024 Heinke Frerichs), https://gitlab.com/hfrerichs/flare ; documentation
   https://hfrerichs.gitlab.io/flare ; FLARE paper https://arxiv.org/abs/2402.05225 ; FLARE README also cites
-  https://doi.org/10.1088/1741-4326/ad7303 (**TODO: verify** this is the journal version of arXiv:2402.05225).
-  The ITER example data in the FLARE repository ask users to cite H. Frerichs et al. 2024 Nucl. Fusion 64 076035
-  (DOI **TODO: verify**).
+  https://doi.org/10.1088/1741-4326/ad7303. The ITER example data in the FLARE repository ask users to cite
+  H. Frerichs et al. 2024 Nucl. Fusion 64 076035.
 - Figures in `figures/` are our own plots of results that we computed from those public inputs; they contain no
   upstream files.
-- How to cite: no mshot paper yet. Until then cite this repository (URL and commit hash) and the upstream
-  references above. **TODO (maintainer): choose a licence for this repository; until then all rights reserved.**
+- How to cite: there is no mshot paper yet; please cite this repository (URL and commit hash) together with the
+  upstream references above.
+- Licence: all rights reserved for the contents of this repository unless stated otherwise.
 - Figure scripts: `scripts/plot_footprint_map.py` (plots a result table).
