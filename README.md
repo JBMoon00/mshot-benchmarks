@@ -7,7 +7,20 @@ Benchmark **results** for the field-line / guiding-centre tool **mshot**, on **p
 > Upstream input files, FLARE source code and FLARE output files are not copied here: every case links to the
 > upstream source (see [REPRODUCE.md](REPRODUCE.md)).
 
-See also the [example gallery](GALLERY.md) (field-line tracing, footprint maps, guiding-centre orbits).
+![mshot examples: field-line tracing, footprint maps and guiding-centre orbits](gallery/fig5_overview_2x2.png)
+
+<table>
+<tr>
+<td width="50%"><img src="gallery/fig1_flt_poincare_rmp.png" alt="Field-line Poincare map, ITER n=3 RMP"><br><sub>Field-line tracing: ITER with an n=3 perturbation (islands and stochastic edge)</sub></td>
+<td width="50%"><img src="gallery/fig2_footprint_maps.png" alt="Divertor footprint maps"><br><sub>Divertor-target footprint maps</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="gallery/fig3_gc_iter_alpha_orbits.png" alt="Guiding-centre alpha orbits in ITER"><br><sub>Guiding-centre orbits of 3.5 MeV alphas in ITER</sub></td>
+<td width="50%"><img src="gallery/fig4_gc_qa_stellarator.png" alt="Guiding-centre alphas in a QA stellarator"><br><sub>Guiding-centre alphas in a quasi-axisymmetric stellarator</sub></td>
+</tr>
+</table>
+
+Details and input provenance: [example gallery](GALLERY.md).
 
 ## Cases
 
